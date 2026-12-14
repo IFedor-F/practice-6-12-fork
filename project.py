@@ -45,7 +45,7 @@ def find_max_number(array):
                 print(f'Строка {line_num + 1}, столбец {column_num + 1}.')
 
 
-def tranpose(array):
+def transpose(array):
     ''''Функция транспонирует массив и возвращает его.'''
     width = len(array[0])
     transposed_array = []
@@ -60,9 +60,9 @@ def tranpose(array):
 def sort_columns(array):
     '''Функция упорядочивает по возрастанию элементы столбцов массива.'''
     sorted_transposed_array = []
-    for transposed_array_line in tranpose(array):
+    for transposed_array_line in transpose(array):
         sorted_transposed_array.append(sorted(transposed_array_line))
-    return tranpose(sorted_transposed_array)
+    return transpose(sorted_transposed_array)
 
 
 def find_multiples_of_5(array):
