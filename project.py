@@ -214,5 +214,5 @@ def main():
             break
     print('Выполнение программы завершено.')
 
-
-main()
+if __name__ == "__main__":
+    main()
