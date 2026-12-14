@@ -175,16 +175,13 @@ def size_entry():
 
 def is_natural_num(number_to_check):
     '''Проверка, что строка number_to_check - натуральное число.'''
-    if is_int(number_to_check):
-        if int(number_to_check) > 0:
-            return True
-    return False
+    return is_int(number_to_check) and int(number_to_check) > 0
 
 
 def is_int(number_to_check):
     '''Проверка, что строку number_to_check можно преобразовать в int.'''
     try:
-        number = int(number_to_check)
+        _number = int(number_to_check)
         return True
     except OverflowError:
         return False
